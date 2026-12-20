@@ -32,3 +32,9 @@
 #   4) d
 
 # Решение
+items = []
+for _ in range(4):
+    items.append(input())
+
+for index, item in enumerate(items, start=1):
+    print(f"{index}) {item}")

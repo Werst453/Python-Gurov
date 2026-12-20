@@ -30,3 +30,15 @@
 #   Сидоров: 2
 
 # Решение
+n = int(input())
+
+surnames = []
+for _ in range(n):
+    surnames.append(input())
+
+grades = []
+for _ in range(n):
+    grades.append(int(input()))
+
+for surname, grade in zip(surnames, grades):
+    print(f"{surname}: {grade}")

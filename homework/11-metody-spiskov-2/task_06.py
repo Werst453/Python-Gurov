@@ -28,3 +28,13 @@
 #   Позиция: 1
 
 # Решение
+n = int(input())
+
+shelf = []
+for _ in range(n):
+    shelf.append(input())
+
+target = input()
+position = shelf.index(target) + 1
+
+print(f"Позиция: {position}")

@@ -39,3 +39,17 @@
 #   Всего: 1
 
 # Решение
+n1 = int(input())
+branch1 = []
+for _ in range(n1):
+    branch1.append(int(input()))
+
+n2 = int(input())
+branch2 = []
+for _ in range(n2):
+    branch2.append(int(input()))
+
+branch1.extend(branch2)
+
+print(branch1)
+print(f"Всего: {len(branch1)}")

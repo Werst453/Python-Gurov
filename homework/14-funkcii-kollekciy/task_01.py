@@ -32,3 +32,11 @@
 #   
 
 # Решение
+n = int(input())
+
+customers = []
+for _ in range(n):
+    customers.append(input())
+
+for index, name in enumerate(customers, start=1):
+    print(f"{index}. {name}")

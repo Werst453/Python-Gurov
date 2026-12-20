@@ -25,3 +25,11 @@
 #   [70]
 
 # Решение
+n = int(input())
+
+laps = []
+for _ in range(n):
+    laps.append(int(input()))
+
+laps.reverse()
+print(laps)

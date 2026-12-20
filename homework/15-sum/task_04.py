@@ -34,3 +34,11 @@
 #   Пятёрок: 0
 
 # Решение
+n = int(input())
+
+is_five = []
+for _ in range(n):
+    grade = int(input())
+    is_five.append(grade == 5)
+
+print(f"Пятёрок: {sum(is_five)}")

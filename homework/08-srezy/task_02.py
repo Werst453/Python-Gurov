@@ -30,3 +30,8 @@
 #   [1, 1]
 
 # Решение
+readings = []
+for _ in range(6):
+    readings.append(int(input()))
+
+print(readings[-2:])

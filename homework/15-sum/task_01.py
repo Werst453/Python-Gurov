@@ -30,3 +30,10 @@
 #   Итого: 0
 
 # Решение
+n = int(input())
+
+prices = []
+for _ in range(n):
+    prices.append(int(input()))
+
+print(f"Итого: {sum(prices)}")

@@ -26,3 +26,13 @@
 #   []
 
 # Решение
+n = int(input())
+
+queue = []
+for _ in range(n):
+    queue.append(input())
+
+called = queue.pop(0)
+
+print(f"Вызван: {called}")
+print(queue)

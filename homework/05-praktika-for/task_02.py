@@ -30,3 +30,11 @@
 #   Итого в 1 раз
 
 # Решение
+stages = int(input())
+result = 1
+
+for _ in range(stages):
+    factor = int(input())
+    result *= factor
+
+print(f"Итого в {result} раз")

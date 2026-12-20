@@ -29,3 +29,10 @@
 #   С конца:
 
 # Решение
+workouts = input()
+
+every_other = slice(None, None, 2)
+reversed_order = slice(None, None, -1)
+
+print(f"Через день: {workouts[every_other]}")
+print(f"С конца: {workouts[reversed_order]}")

@@ -29,3 +29,13 @@
 #   Очередь пуста
 
 # Решение
+n = int(input())
+
+queue = []
+for _ in range(n):
+    queue.append(input())
+
+if queue:
+    print(f"Первым обслужат: {queue[0]}")
+else:
+    print("Очередь пуста")
